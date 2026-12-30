@@ -10,4 +10,4 @@ packages: hackage-security
           precompute-fileinfo
 
 package hackage-security
-  tests: true
+  tests: True
