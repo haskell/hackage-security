@@ -1,4 +1,4 @@
-resolver: nightly-2025-09-06
+resolver: lts-25.3
 packages:
 - example-client
 - hackage-repo-tool

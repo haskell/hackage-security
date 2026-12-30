@@ -1,6 +1,7 @@
 cabal-version:       1.18
 name:                hackage-security
 version:             0.6.4.0
+x-revision:          1
 
 synopsis:            Hackage security library
 description:         The hackage security library provides both server and
@@ -31,8 +32,8 @@ bug-reports:         https://github.com/haskell/hackage-security/issues
 build-type:          Simple
 
 tested-with:
-  GHC == 9.14.1
-  GHC == 9.12.4
+  GHC == 9.14.2
+  GHC == 9.12.5
   GHC == 9.10.3
   GHC == 9.8.4
   GHC == 9.6.7
@@ -113,14 +114,14 @@ library
                        filepath          >= 1.4.2    && < 1.6,
                        mtl               >= 2.2.2    && < 2.4,
                        network-uri       >= 2.6      && < 2.7,
-                       network           >= 2.6      && < 3.3,
+                       network           >= 2.6      && < 4.1,
                        parsec            >= 3.1.13   && < 3.2,
                        pretty            >= 1.0      && < 1.2,
                        -- 0.4.2 introduces TarIndex, 0.4.4 introduces more
                        -- functionality, 0.5.0 changes type of serialise
                        tar               >= 0.5      && < 0.8,
                        template-haskell  >= 2.13     && < 2.25,
-                       time              >= 1.8.0.2  && < 1.16,
+                       time              >= 1.8.0.2  && < 1.17,
                        transformers      >= 0.3      && < 0.7,
                        zlib              >= 0.5      && < 0.8,
                        -- whatever versions are bundled with ghc:
@@ -204,7 +205,7 @@ test-suite TestSuite
                          -- tasty-1.1.0.4 is the version in Stackage LTS 12.26 (GHC 8.4)
                        tasty-hunit           == 0.10.*,
                        tasty-quickcheck      >= 0.10     && < 1,
-                       QuickCheck            >= 2.11     && < 2.19,
+                       QuickCheck            >= 2.11     && < 2.20,
                        aeson                 >= 1.4      && < 1.6 || >= 2.0 && < 2.4,
                        vector                >= 0.12     && < 0.14,
                        unordered-containers  >= 0.2.8.0  && < 0.3,

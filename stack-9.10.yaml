@@ -1,4 +1,4 @@
-resolver: lts-24.9
+resolver: lts-24.73
 packages:
 - example-client
 - hackage-repo-tool
