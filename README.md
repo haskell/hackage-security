@@ -838,8 +838,8 @@ regard as a Hackage-1 repository is one hosted on `hackage.haskell.org`).
 [ZuriHac]: http://www.well-typed.com/blog/2015/06/cabal-hackage-hacking-at-zurihac/
 [StackageNightly]: http://www.stackage.org/
 [DebianJessie]: https://wiki.debian.org/DebianJessie
-[Targetshs]: https://github.com/well-typed/hackage-security/blob/master/hackage-security/src/Hackage/Security/TUF/Targets.hs
-[Patternshs]: https://github.com/well-typed/hackage-security/blob/master/hackage-security/src/Hackage/Security/TUF/Patterns.hs
+[Targetshs]: https://github.com/haskell/hackage-security/blob/master/hackage-security/src/Hackage/Security/TUF/Targets.hs
+[Patternshs]: https://github.com/haskell/hackage-security/blob/master/hackage-security/src/Hackage/Security/TUF/Patterns.hs
 [bfeb01f]: https://github.com/haskell/cabal/commit/bfeb01f
 [63a8c728]: https://github.com/haskell/hackage-server/commit/63a8c728
 [3cfe4de]: https://github.com/haskell/hackage-server/commit/3cfe4de
